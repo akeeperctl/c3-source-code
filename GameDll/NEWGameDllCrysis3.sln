@@ -1,0 +1,91 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CryGameCrysis3", "GameDllCrysis3.vcxproj", "{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Durango = Debug|Durango
+		Debug|ORBIS = Debug|ORBIS
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Performance|Durango = Performance|Durango
+		Performance|ORBIS = Performance|ORBIS
+		Performance|x64 = Performance|x64
+		Performance|x86 = Performance|x86
+		Profile Server Only|Durango = Profile Server Only|Durango
+		Profile Server Only|ORBIS = Profile Server Only|ORBIS
+		Profile Server Only|x64 = Profile Server Only|x64
+		Profile Server Only|x86 = Profile Server Only|x86
+		Profile|Durango = Profile|Durango
+		Profile|ORBIS = Profile|ORBIS
+		Profile|x64 = Profile|x64
+		Profile|x86 = Profile|x86
+		Release Server Only|Durango = Release Server Only|Durango
+		Release Server Only|ORBIS = Release Server Only|ORBIS
+		Release Server Only|x64 = Release Server Only|x64
+		Release Server Only|x86 = Release Server Only|x86
+		Release|Durango = Release|Durango
+		Release|ORBIS = Release|ORBIS
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Debug|Durango.ActiveCfg = Debug|Durango
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Debug|Durango.Build.0 = Debug|Durango
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Debug|ORBIS.ActiveCfg = Debug|ORBIS
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Debug|ORBIS.Build.0 = Debug|ORBIS
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Debug|x64.ActiveCfg = Debug|x64
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Debug|x64.Build.0 = Debug|x64
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Debug|x86.ActiveCfg = Debug|Win32
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Debug|x86.Build.0 = Debug|Win32
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Performance|Durango.ActiveCfg = Performance|Durango
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Performance|Durango.Build.0 = Performance|Durango
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Performance|ORBIS.ActiveCfg = Performance|ORBIS
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Performance|ORBIS.Build.0 = Performance|ORBIS
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Performance|x64.ActiveCfg = Performance|x64
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Performance|x64.Build.0 = Performance|x64
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Performance|x86.ActiveCfg = Performance|Win32
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Performance|x86.Build.0 = Performance|Win32
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Profile Server Only|Durango.ActiveCfg = Profile Server Only|Durango
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Profile Server Only|Durango.Build.0 = Profile Server Only|Durango
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Profile Server Only|ORBIS.ActiveCfg = Profile Server Only|ORBIS
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Profile Server Only|ORBIS.Build.0 = Profile Server Only|ORBIS
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Profile Server Only|x64.ActiveCfg = Profile Server Only|x64
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Profile Server Only|x64.Build.0 = Profile Server Only|x64
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Profile Server Only|x86.ActiveCfg = Profile Server Only|Win32
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Profile Server Only|x86.Build.0 = Profile Server Only|Win32
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Profile|Durango.ActiveCfg = Profile|Durango
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Profile|Durango.Build.0 = Profile|Durango
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Profile|ORBIS.ActiveCfg = Profile|ORBIS
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Profile|ORBIS.Build.0 = Profile|ORBIS
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Profile|x64.ActiveCfg = Profile|x64
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Profile|x64.Build.0 = Profile|x64
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Profile|x86.ActiveCfg = Profile|Win32
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Profile|x86.Build.0 = Profile|Win32
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Release Server Only|Durango.ActiveCfg = Release Server Only|Durango
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Release Server Only|Durango.Build.0 = Release Server Only|Durango
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Release Server Only|ORBIS.ActiveCfg = Release Server Only|ORBIS
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Release Server Only|ORBIS.Build.0 = Release Server Only|ORBIS
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Release Server Only|x64.ActiveCfg = Release Server Only|x64
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Release Server Only|x64.Build.0 = Release Server Only|x64
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Release Server Only|x86.ActiveCfg = Release Server Only|Win32
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Release Server Only|x86.Build.0 = Release Server Only|Win32
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Release|Durango.ActiveCfg = Release|Durango
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Release|Durango.Build.0 = Release|Durango
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Release|ORBIS.ActiveCfg = Release|ORBIS
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Release|ORBIS.Build.0 = Release|ORBIS
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Release|x64.ActiveCfg = Release|x64
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Release|x64.Build.0 = Release|x64
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Release|x86.ActiveCfg = Release|Win32
+		{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B66030A0-8DD3-443E-823E-5549E70E6E4A}
+	EndGlobalSection
+EndGlobal

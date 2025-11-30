@@ -1,0 +1,6 @@
+
+#if !defined(_RELEASE)
+#define PERSISTANTS_STATS_DEBUG_SCREEN 1
+#else
+#define PERSISTANTS_STATS_DEBUG_SCREEN 0
+#endif

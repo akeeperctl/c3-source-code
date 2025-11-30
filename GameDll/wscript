@@ -1,0 +1,27 @@
+#############################################################################
+## Crytek Source File
+## Copyright (C) 2013, Crytek Studios
+##
+## Creator: Christopher Bolte
+## Date: Oct 31, 2013
+## Description: WAF  based build system
+#############################################################################
+	
+def build(bld):
+
+	bld.CryEngineModule(
+		target        = 'CryGameCrysis3',
+		vs_filter     = 'Projects/Crysis3',		
+		file_list     = 'gamedll.waf_files', 
+
+		features      = 'durango_title_id',
+		pch           = 'StdAfx.cpp',
+		includes      = [ '.',  Path('Code/CryEngine/CryAction')],
+
+		performance_includes    = [ Path('Code/SDKs/CrispRMF-C++-3.0.0/CryCrispWrapper') ],
+		release_includes				= [ Path('Code/SDKs/CrispRMF-C++-3.0.0/CryCrispWrapper') ],
+
+		win_lib       = [ 'shell32', 'Gdi32' ],
+
+		durango_lib         = [ 'etwplus', 'ixmlhttprequest2', 'Ws2_32', 'uuid' ],
+	)

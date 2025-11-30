@@ -1,0 +1,3700 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Scripts">
+      <UniqueIdentifier>{b4e01ae5-82de-47bb-89e6-358802e5efa7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Playlists">
+      <UniqueIdentifier>{4e01d877-09cc-4372-9fbd-9ea4c4c5b2cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Effects">
+      <UniqueIdentifier>{7ab95303-7df9-458c-aa78-03bdbd6e2071}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\PerformanceTests">
+      <UniqueIdentifier>{b69a7c54-b631-44eb-9826-9cfae32a957a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI">
+      <UniqueIdentifier>{ace3e330-538a-4454-9327-2bb3a4daac41}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\GroupBehaviors">
+      <UniqueIdentifier>{b3677d01-f826-41a9-87e9-dfbb10c495e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\SelectionTrees">
+      <UniqueIdentifier>{612b3198-fb31-4279-9afb-2075a871c4d3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\SelectionTrees\Coordinations">
+      <UniqueIdentifier>{d11a7e0b-b3bf-43f2-9cb7-4f9a6ed2e1e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\SelectionTrees\Group">
+      <UniqueIdentifier>{f76a675a-75a1-47c9-a2ab-6f87f471d94f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Communication">
+      <UniqueIdentifier>{0bf0c98a-f14a-4583-9652-b139e853786c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Coordination">
+      <UniqueIdentifier>{b23a03da-7192-49b9-805e-16f1043e9700}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors">
+      <UniqueIdentifier>{d29b71df-aba8-4204-9b16-92c63e6144f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens">
+      <UniqueIdentifier>{97fb0a67-6152-44d1-b636-eea4590746b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienGrunt">
+      <UniqueIdentifier>{deb2fc97-c3ed-47a9-b71a-39d94d570f79}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination">
+      <UniqueIdentifier>{7a487630-448e-476e-a454-53f84cc1b95a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\Assault">
+      <UniqueIdentifier>{4331bf72-33a0-42ae-bc3c-c36a25c907f5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\DefensiveLine">
+      <UniqueIdentifier>{5543a5d3-5865-4a15-947d-fe3554993929}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\Search">
+      <UniqueIdentifier>{e17a5e8d-43b6-4ea6-b87a-25f105bb4e55}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\FriendlyDeath">
+      <UniqueIdentifier>{a3a2e470-9e16-44c5-9ef5-a0c29efa599d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienHeavy">
+      <UniqueIdentifier>{dd90d7e2-28ee-4a83-933e-3b94a01b0025}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienHeavy\Coordination">
+      <UniqueIdentifier>{2ff5c2f3-195e-4254-ac52-a7684ccc1e79}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienPinger">
+      <UniqueIdentifier>{23ba2e9a-3196-410e-9026-568d81d6b7e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienStalker">
+      <UniqueIdentifier>{6079da00-71e6-4e9c-bdab-be0ac6bb0929}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination">
+      <UniqueIdentifier>{33dd415f-55f1-4ba7-8b58-346d2b909c6d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination\Search">
+      <UniqueIdentifier>{461b7d8d-c27b-43a7-a1ac-363dee892d78}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination\FriendlyDeath">
+      <UniqueIdentifier>{7abc2d7a-ce0b-4ddd-b433-e759cfe8314f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienTick">
+      <UniqueIdentifier>{252fc530-e475-4681-a2dd-bff8d3ddd9d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewHumans">
+      <UniqueIdentifier>{000ed86b-6314-4d00-a5c6-2369fa431232}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewHumans\HumanGrunt">
+      <UniqueIdentifier>{513e40c2-374e-4504-9ccf-42380c105050}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination">
+      <UniqueIdentifier>{24f2626c-67cc-451c-b222-8fdc59721834}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\DefensiveLine">
+      <UniqueIdentifier>{630a15e3-089f-48bd-aa31-4ce2023ded1c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\Assault">
+      <UniqueIdentifier>{c3fd3f18-cfd8-4589-a3d7-22f1ff4720cf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath">
+      <UniqueIdentifier>{595758e5-53b1-403c-9431-b86ca72f96a8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\Search">
+      <UniqueIdentifier>{e37d540f-c17e-448b-8afe-53e9d9ed8b29}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewHumans\Lockhart">
+      <UniqueIdentifier>{d1e95d33-dcf0-44e6-9c2c-b3f6f00e1551}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities">
+      <UniqueIdentifier>{2c05364c-f7f1-47ee-974e-1e3ea7627945}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\Player">
+      <UniqueIdentifier>{c457240e-3cce-4da1-a77b-668f3d0acf57}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\SHARED">
+      <UniqueIdentifier>{c3d39627-ba48-4bc9-b3c3-52e031125c4f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\SHARED\InVehicle">
+      <UniqueIdentifier>{846d3c18-43d6-47d4-88a2-b7c61ed633cc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\SHARED\Jobs">
+      <UniqueIdentifier>{4f921ca1-cfd9-4a89-ab79-2ba37ea4b960}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\SHARED\Other">
+      <UniqueIdentifier>{f77bdb69-b171-4645-9a94-7dd0153ad87b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES">
+      <UniqueIdentifier>{74377c48-f2ff-42b0-b0d5-a5476243a38d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\BlackopsHeli">
+      <UniqueIdentifier>{217ec0fa-ae13-4b22-90b4-643a4f4a99ec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\AAA">
+      <UniqueIdentifier>{3fd3497d-307f-4915-9bb9-a6e2c3a2f727}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\APC">
+      <UniqueIdentifier>{bd3a009c-e8fc-43fe-b451-27dec0367f36}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\BOAT">
+      <UniqueIdentifier>{4fd377bc-bec0-460a-9073-436c460dce2d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\CAR">
+      <UniqueIdentifier>{4fe3f31d-6ba1-4d1e-84a1-d9300f36dc45}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\PATROLBOAT">
+      <UniqueIdentifier>{7e101a54-db6d-4eee-9f2e-26cbc3260062}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\TANK">
+      <UniqueIdentifier>{afb4919e-fdae-4cb5-b3dd-f0f9fa465dad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\TANKCLOSE">
+      <UniqueIdentifier>{90472f9d-0129-4ec9-99c9-7f71e66f69c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\TANKFIXED">
+      <UniqueIdentifier>{15fec5ac-e9ef-4cbf-9352-17d423d5c050}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Shared">
+      <UniqueIdentifier>{a8e6df15-605e-48c6-a228-1a08b33dcaad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Characters">
+      <UniqueIdentifier>{73869143-caa6-4e63-a034-e399b70a28db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Characters\Personalities">
+      <UniqueIdentifier>{eec99bfb-e3e9-4648-b549-8bda119aed29}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Characters\VEHICLES">
+      <UniqueIdentifier>{17f4335c-dda8-4f5b-b5fe-9f6f27c05893}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Formations">
+      <UniqueIdentifier>{9c90f538-d7ab-47c4-8267-3189dcdb326e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\GoalPipes">
+      <UniqueIdentifier>{b39cf897-77c6-4b44-b1f4-79e898e51010}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Logic">
+      <UniqueIdentifier>{50c95e50-067a-48f1-8515-63ad268a48cc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Packs">
+      <UniqueIdentifier>{9751c254-5c56-4950-9017-2e62fe2fcd39}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Packs\Animation">
+      <UniqueIdentifier>{92eab009-4ede-4688-aa53-c97ccef468c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\TPS">
+      <UniqueIdentifier>{c39c5a7d-f41e-4848-89de-2b1a96625fc0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\DataPatcher">
+      <UniqueIdentifier>{9e9121d6-9713-40cb-91d2-076e5464d5a4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities">
+      <UniqueIdentifier>{758769f3-98a3-4e11-a98d-fe7e8aa5a7aa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\actor">
+      <UniqueIdentifier>{3a714b1d-ca51-4f62-b804-7dbdf2fc2cdf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\actor\Parameters">
+      <UniqueIdentifier>{dbf82a64-8f9a-4a3a-b17a-b5b711866357}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\actor\Animation">
+      <UniqueIdentifier>{f3ca83e6-416d-42fa-a79c-fa2256d99945}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\AI">
+      <UniqueIdentifier>{2ec1f0c6-9dda-42fc-b4f4-7527de8d15d1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\AI\NewAliens">
+      <UniqueIdentifier>{0f5a1925-55c7-437b-bc64-ec4c051779d4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\AI\NewHumans">
+      <UniqueIdentifier>{10ab91fc-2c6c-42c1-9d16-dc3dba5c8b7e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\AI\Shared">
+      <UniqueIdentifier>{09fb14c1-10f5-4c64-8d51-3ead91b54ea4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\AISpawners">
+      <UniqueIdentifier>{37977e9d-eddd-4d26-bdf1-c66fb7b6d861}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Boids">
+      <UniqueIdentifier>{1ced990a-17b6-4905-ab10-14fbe1ea35ad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\ContextualNavigation">
+      <UniqueIdentifier>{8f9c0a4d-901e-4dfc-a547-43e4cb36b228}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Default">
+      <UniqueIdentifier>{2c5fadbf-b9e3-413f-938c-1fd1e7426bcd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Doors">
+      <UniqueIdentifier>{ff8a4245-468b-4982-bbe9-53ccd5da7d70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Elevators">
+      <UniqueIdentifier>{6501466a-8bb5-4810-b846-ee90ad1fa471}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Environment">
+      <UniqueIdentifier>{0ac5918f-10ad-451d-9db5-78b10a87a476}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\HUD">
+      <UniqueIdentifier>{201ac74d-c904-4a27-881b-e1621fdc209b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items">
+      <UniqueIdentifier>{c23c7f65-fe11-4cc6-9896-b79dd92de48b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2">
+      <UniqueIdentifier>{96cdcae7-e3b0-464c-9376-8da6f747a709}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Accessories">
+      <UniqueIdentifier>{837fe874-2735-4ad0-b065-715a01efba49}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Ammo">
+      <UniqueIdentifier>{c09ea7c4-8929-4a21-85a4-1438e5c7ea69}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Ammo\Aliens">
+      <UniqueIdentifier>{580c4865-efd2-4237-bd90-ed8e2143d832}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Ammo\Humans">
+      <UniqueIdentifier>{13da707d-fa83-4968-bfa4-b716a73889c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Ammo\Perks">
+      <UniqueIdentifier>{2532a954-2ddb-4237-a917-79e1518683b3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Ammo\Vehicles">
+      <UniqueIdentifier>{f3c3f569-18a5-4634-95c6-7545c44e8a59}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Gamemodes">
+      <UniqueIdentifier>{9d06700d-f08f-41dc-b6c1-b87d5cd69868}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Weapons">
+      <UniqueIdentifier>{b3b5f4aa-f4dd-47fa-a94f-1fb21d6d65b3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Weapons\Aliens">
+      <UniqueIdentifier>{8f0999f1-49bb-4480-99ce-f79f204b90d3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Weapons\Debug">
+      <UniqueIdentifier>{48255054-112a-4fd0-a733-b97191ef591e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Weapons\Humans">
+      <UniqueIdentifier>{9070f983-b66c-427d-8271-9a7b34ad22d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Weapons\Vehicles">
+      <UniqueIdentifier>{1c4cf3de-5432-4c17-b71c-38e90af5096b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Lights">
+      <UniqueIdentifier>{97ef58d5-3793-4032-a7a9-08761ac13434}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Multiplayer">
+      <UniqueIdentifier>{65820e34-62d3-48bc-9bf7-9593077b8b10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\NanoSuit">
+      <UniqueIdentifier>{aa34b482-c2b4-4b64-9b1d-239f10f240b3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Others">
+      <UniqueIdentifier>{382ade98-1e5d-4400-977f-a91c9411a871}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Particle">
+      <UniqueIdentifier>{aa2799fd-89a5-4163-8e48-cec7801f303b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Physics">
+      <UniqueIdentifier>{1145efd8-7beb-4cd2-b404-68ebe2bd05dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\PlayerInteractive">
+      <UniqueIdentifier>{3cba5131-9984-45c1-9761-a3fe0803c61e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Render">
+      <UniqueIdentifier>{b1a639d1-3254-4dca-9d86-5493b03fc365}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Sound">
+      <UniqueIdentifier>{dbd08c03-0da3-4b24-ba36-ed429c648cc5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Triggers">
+      <UniqueIdentifier>{498b5031-a500-4562-b61f-4fffbbf90600}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Vehicles">
+      <UniqueIdentifier>{c873e278-ff11-4198-9fb4-995a47fa295d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Vehicles\DamagesTemplates">
+      <UniqueIdentifier>{1fdcacfe-519f-4746-8f9e-da45e7e4f9be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Vehicles\Implementations">
+      <UniqueIdentifier>{25ad5bd4-5e27-4501-b3d6-1a58babe3f8a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Vehicles\Implementations\Xml">
+      <UniqueIdentifier>{adb62830-72c1-4cf8-b2e3-d3c4571658c1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Vehicles\Lights">
+      <UniqueIdentifier>{ec76f04d-a7bb-4ce2-9305-f33145d4593a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\ZeroG">
+      <UniqueIdentifier>{b77c103e-8004-4401-81ea-bd9a56621013}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\_Archive">
+      <UniqueIdentifier>{535d1c22-3638-434d-a167-df10876b191a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\AlienTech">
+      <UniqueIdentifier>{a89ec749-de2c-4ea8-8e91-ba3de2e5d808}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\AlienTech\Xml">
+      <UniqueIdentifier>{d3151b4b-9a73-4e96-b7fa-d91900ae43ea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Expressions">
+      <UniqueIdentifier>{c0f7152a-15ed-4736-8e18-124a8c942470}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\FeatureTests">
+      <UniqueIdentifier>{3451e660-327e-4ae8-8d91-a081aa755f74}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\FlowNodes">
+      <UniqueIdentifier>{3d7ec615-5c2e-4e09-a596-a45d0b8554d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\FrontEnd">
+      <UniqueIdentifier>{cce71eec-5d48-495c-acd1-10e621c673bc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\GameRules">
+      <UniqueIdentifier>{1d3501bb-0d5b-4490-9267-1da98ff7927f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\HUD">
+      <UniqueIdentifier>{deba07a5-6244-4991-acd5-c62c2969c246}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Network">
+      <UniqueIdentifier>{e53d0fc6-5313-4188-9331-cf8dc89ee410}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\PerkInfo">
+      <UniqueIdentifier>{0d5a833a-a302-45b9-a26c-5cd1433ba42a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Progression">
+      <UniqueIdentifier>{12550d49-4120-47d6-9a26-b81c7131f137}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Progression\Presale">
+      <UniqueIdentifier>{7c785c65-f61a-40e1-a554-132bd3028d3d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Sounds">
+      <UniqueIdentifier>{bb940d44-625c-4e95-aa29-5cfc0d4253bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\UI">
+      <UniqueIdentifier>{7e5a1b79-74ad-49a6-bbf4-54a27d056675}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Utils">
+      <UniqueIdentifier>{31e7e451-c216-4eb6-8c25-cf17a9cdc269}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\AI\Characters">
+      <UniqueIdentifier>{45778F76-5902-4768-8168-23DE705CA42D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\KillCam">
+      <UniqueIdentifier>{5180626B-4E12-4B7C-B3B8-F4E389DA0B59}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Mannequin">
+      <UniqueIdentifier>{68E86009-3F06-4CA9-8651-0A9532020A4A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Matchmaking">
+      <UniqueIdentifier>{26D20519-CAB6-4AFC-99B4-6ADE48EB23C6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Turret">
+      <UniqueIdentifier>{5f997c5a-125e-41a1-8a42-8edbe15bbd10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\EnvironmentalWeapons">
+      <UniqueIdentifier>{56494722-A8EF-4F52-A0D8-5884D8672E2C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\BehaviorTrees">
+      <UniqueIdentifier>{5B9FD33D-FA73-4942-9D62-9893CD805761}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Ammo\Special">
+      <UniqueIdentifier>{0a73fb5e-e453-4b8d-a908-f7132104eb31}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\NYFeed">
+      <UniqueIdentifier>{86d83a56-6a60-45d7-a8e5-8a25e20382d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Ammo\Levels">
+      <UniqueIdentifier>{2678ef68-3e39-4274-918d-f8a49001a49c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Weapons\Levels">
+      <UniqueIdentifier>{54ab5b54-2582-49eb-b3bf-ebcd3934d15b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\AI\Characters\Xml">
+      <UniqueIdentifier>{c9e39968-fa0b-4346-b379-6efa88653a2d}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\..\C3\Scripts\animPairs.xml">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AnimPrototyping.xml">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\BALANCING.lua">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\callbacks.txt">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\common.lua">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FontColors.txt">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\gameCodeCoverage.xml">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\lua_funcs.txt">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\main.lua">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Map.lua">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\physics.lua">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\saveutils.lua">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Shooter.xml">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\TransitionTableSample.xml">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Tweaks.lua">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\TweaksConfig.lua">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\TweakSystem.lua">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\!rss_test.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\!variantsRSS_test.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\ASSAULT.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\CRASH.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\CTF.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\EPD.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\EXTRACTION.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\IA.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\Marketing.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\MP_REVEAL.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\MP_SF.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\MP_STRESS.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\PlaylistIndex.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\StandardVariants.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\TIA.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\VariantsIndex.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Effects\GameEffects.xml">
+      <Filter>Scripts\Effects</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\PerformanceTests\pier_flycam.cfg">
+      <Filter>Scripts\PerformanceTests</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\PerformanceTests\pier_flycam_addplayers.cfg">
+      <Filter>Scripts\PerformanceTests</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\PerformanceTests\pier_stresstest.cfg">
+      <Filter>Scripts\PerformanceTests</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\AIBehavior.lua">
+      <Filter>Scripts\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\aiconfig.lua">
+      <Filter>Scripts\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\AIGroupBehavior.lua">
+      <Filter>Scripts\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Anchor.lua">
+      <Filter>Scripts\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Cover.xml">
+      <Filter>Scripts\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Factions.xml">
+      <Filter>Scripts\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Group.lua">
+      <Filter>Scripts\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\lookup.xml">
+      <Filter>Scripts\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Navigation.xml">
+      <Filter>Scripts\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\pathfindProperties.lua">
+      <Filter>Scripts\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\TacticalPositionManager.lua">
+      <Filter>Scripts\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GroupBehaviors\DEFAULT.lua">
+      <Filter>Scripts\AI\GroupBehaviors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GroupBehaviors\GroupAreaSearch.lua">
+      <Filter>Scripts\AI\GroupBehaviors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GroupBehaviors\GroupInvestigateMemberDeath.lua">
+      <Filter>Scripts\AI\GroupBehaviors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GroupBehaviors\GroupLoudKill.lua">
+      <Filter>Scripts\AI\GroupBehaviors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\AlienGrunt.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\AlienHeavy.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\AlienPinger.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\AlienStalker.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\AlienTick.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\blackopsheli.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\Common.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\DevTrees.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\HumanGrunt.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\Lockhart.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\Coordinations\Coordinations.xml">
+      <Filter>Scripts\AI\SelectionTrees\Coordinations</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\Coordinations\GruntCoordinations.xml">
+      <Filter>Scripts\AI\SelectionTrees\Coordinations</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\Coordinations\HumanCoordinations.xml">
+      <Filter>Scripts\AI\SelectionTrees\Coordinations</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\Coordinations\StalkerCoordinations.xml">
+      <Filter>Scripts\AI\SelectionTrees\Coordinations</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\Group\Group.xml">
+      <Filter>Scripts\AI\SelectionTrees\Group</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Communication\BasicCommunications.xml">
+      <Filter>Scripts\AI\Communication</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Communication\ChannelConfig.xml">
+      <Filter>Scripts\AI\Communication</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Coordination\Alerted.xml">
+      <Filter>Scripts\AI\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Coordination\Combat.xml">
+      <Filter>Scripts\AI\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Coordination\Coordination.lua">
+      <Filter>Scripts\AI\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Coordination\Idle.xml">
+      <Filter>Scripts\AI\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Coordination\Search.xml">
+      <Filter>Scripts\AI\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Coordination\SearchCoordinations.xml">
+      <Filter>Scripts\AI\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\AIBaseBehavior.lua">
+      <Filter>Scripts\AI\Behaviors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\DEFAULT.lua">
+      <Filter>Scripts\AI\Behaviors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\ForcedExecute.lua">
+      <Filter>Scripts\AI\Behaviors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Template.lua">
+      <Filter>Scripts\AI\Behaviors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienBaseBehavior.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntAvoidImmediateThreat.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntCallReinforcements.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntCloseRange.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntCombatAssault.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntForcedExecute.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntIdle.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntAlertInterested.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntAlertSuspected.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntAlertThreatened.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntAlertUnderFire.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntApproach.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntArmorEngage.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntBaseBehavior.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntDefendPositionInCover.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntDefendPositionInOpenArea.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntHoldGroundInCover.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntHoldGroundInPosition.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntHoldGroundRelocate.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntInCover.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntLookAround.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntMoveToDefendPosition.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntPlasmaGrenade.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntSpectacularKill.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntUnderPressureInCover.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\GruntUnderPressureInOpenArea.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\GruntAlertEmpty.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\GruntIdleEmpty.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\GruntInterestedCoordinated.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\GruntInvestigateDeadBody.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\GruntThreatenedCoordinated.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\Assault\AlienGruntAssault.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\Assault</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\Assault\AlienGruntBaseOfFireCoverFire.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\Assault</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\Assault\AlienGruntBaseOfFireRelocate.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\Assault</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\DefensiveLine\AlienGruntDefensiveLineCenter.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\DefensiveLine</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\DefensiveLine\AlienGruntDefensiveLineLeft.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\DefensiveLine</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\DefensiveLine\AlienGruntDefensiveLineRight.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\DefensiveLine</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\Search\AlienGruntAreaSearch.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\Search</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\FriendlyDeath\FriendlyDeathApproachSuspectedSource.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\FriendlyDeath</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\FriendlyDeath\FriendlyDeathGetIntoCover.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\FriendlyDeath</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\FriendlyDeath\FriendlyDeathSupport.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\FriendlyDeath</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\FriendlyDeath\LookInDirOfDeadMember.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt\Coordination\FriendlyDeath</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyAreaSearch.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyBaseBehavior.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyCharge.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyCloseGround.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyCombatAssault.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyCombatSearchApproach.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyCombatSearchClose.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyCombatTargetObject.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyFireMortar.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyForcedExecute.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyIdle.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyMelee.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyWalkAndShoot.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\HeavyHoldGround.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\HeavyPushObstacle.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\HeavySpectacularKill.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\Coordination\HeavyAlertEmpty.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\Coordination\HeavyIdleEmpty.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\Coordination\HeavyInterestedCoordinated.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\Coordination\HeavyThreatenedCoordinated.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienPinger\PingerBaseBehavior.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienPinger</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienPinger\PingerCombat.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienPinger</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienPinger\PingerDetect.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienPinger</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienPinger\PingerIdle.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienPinger</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienPinger\PingerMelee.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienPinger</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienPinger\PingerPatrol.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienPinger</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienPinger\PingerPlasma.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienPinger</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienPinger\PingerSeek.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienPinger</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerAvoidImmediateThreat.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerBaseBehavior.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerCallReinforcements.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerCocky.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerCombatAssault.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerCombatSearchApproach.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerCombatSearchVisor.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerForcedExecute.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerIdle.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerJumpAttack.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerMeleeApproach.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerMeleeAttack.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerSpectacularKill.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerUnderPressure.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\GuardianSearch.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\StalkerAlertInterested.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\StalkerAlertSuspected.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\StalkerAlertThreatened.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\StalkerAlertUnderFire.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\StalkerGetAttention.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\StalkerHunt.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination\StalkerAlertEmpty.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination\StalkerIdleEmpty.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination\StalkerInterestedCoordinated.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination\StalkerInvestigateDeadBody.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination\StalkerThreatenedCoordinated.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination\Search\AlienStalkerAreaSearch.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination\Search</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination\FriendlyDeath\FriendlyDeathApproachSuspectedSource.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination\FriendlyDeath</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination\FriendlyDeath\FriendlyDeathGetIntoCover.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination\FriendlyDeath</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination\FriendlyDeath\FriendlyDeathSupport.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination\FriendlyDeath</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination\FriendlyDeath\LookInDirOfDeadMember.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker\Coordination\FriendlyDeath</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienTick\AlienTickIdle.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienTick</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanBaseBehavior.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanAlertEmpty.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanAlertInterested.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanAlertSuspected.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanAlertThreatened.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanAlertUnderFire.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanCoverDrift.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanCoverShift.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanDefendPosRelocate.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanEngageFromOpenArea.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanFireRocket.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGoToCover.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGoToMountedWeapon.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntAvoidImmediateThreat.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCallReinforcements.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCloseRange.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCombatAssault.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCombatInCover.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCombatRelocate.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCombatSearchApproach.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCombatSearchScanner.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCombatTargetObject.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCombatUnderPressureInCover.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntForcedExecute.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntIdle.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntLowAmmo.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntThrowGrenade.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntUseMountedWeapon.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanHoldGroundInCover.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanHoldGroundInPosition.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanHoldGroundRelocate.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanIdleEmpty.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanLookAround.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\SniperShootFromSniperSpot.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\SniperTakeCover.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanApproachDeadBody.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanGruntCoverFire.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanGruntFlankLeft.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanGruntFlankRight.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanGruntReload.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanGruntThrowFlashGrenade.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanGruntThrowFragGrenade.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanGruntThrowSmokeGrenade.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanInterestedCoordinated.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanInvestigateDeadBody.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanSearchSuspect.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanThreatenedCoordinated.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\DefensiveLine\HumanGruntDefensiveLineCenter.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\DefensiveLine</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\DefensiveLine\HumanGruntDefensiveLineLeft.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\DefensiveLine</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\DefensiveLine\HumanGruntDefensiveLineRight.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\DefensiveLine</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\Assault\HumanGruntAssault.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\Assault</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\Assault\HumanGruntBaseOfFireCoverFire.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\Assault</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\Assault\HumanGruntBaseOfFireRelocate.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\Assault</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath\FriendlyDeathApproachSuspectedSource.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath\FriendlyDeathGetIntoCover.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath\FriendlyDeathSupport.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath\LookInDirOfDeadMember.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\Search\HumanGruntAreaSearch.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\Search</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\Lockhart\LockhartAggressive.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\Lockhart</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\Lockhart\LockhartIdle.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\Lockhart</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\Lockhart\LockhartRelocate.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\Lockhart</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Personalities\Player\PlayerAttack.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Player</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Personalities\Player\PlayerIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Player</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Personalities\SHARED\InVehicle\EnteringVehicle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\InVehicle</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Personalities\SHARED\InVehicle\InVehicle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\InVehicle</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Personalities\SHARED\InVehicle\InVehicleAlerted.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\InVehicle</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Personalities\SHARED\InVehicle\InVehicleChangeSeat.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\InVehicle</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Personalities\SHARED\InVehicle\InVehicleControlled.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\InVehicle</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Personalities\SHARED\InVehicle\InVehicleControlledGunner.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\InVehicle</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Personalities\SHARED\InVehicle\InVehicleGunner.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\InVehicle</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Personalities\SHARED\InVehicle\InVehicleTranquilized.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\InVehicle</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Personalities\SHARED\Jobs\Job_StandIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\Jobs</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Personalities\SHARED\Other\Dialog.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\Other</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Personalities\SHARED\Other\Dumb.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\Other</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\VehicleAct.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\VehicleGoto.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\VehicleIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\BlackopsHeli\HeliFireGuns.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\BlackopsHeli</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\BlackopsHeli\HeliFireRockets.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\BlackopsHeli</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\BlackopsHeli\HeliGoto.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\BlackopsHeli</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\BlackopsHeli\HeliIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\BlackopsHeli</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\BlackopsHeli\HeliRelocate.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\BlackopsHeli</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\AAA\AAAIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\AAA</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\APC\APCIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\APC</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\BOAT\BoatIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\BOAT</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\CAR\CarAlerted.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\CAR</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\CAR\CarGoto.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\CAR</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\CAR\CarIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\CAR</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\CAR\CarSkid.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\CAR</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\PATROLBOAT\PatrolBoatIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\PATROLBOAT</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\TANK\TankAlert.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANK</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\TANK\TankAttack.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANK</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\TANK\TANKDEFAULT.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANK</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\TANK\TankEmergencyExit.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANK</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\TANK\TankGoto.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANK</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\TANK\TankIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANK</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\TANK\TankMove.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANK</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\TANKCLOSE\TankCloseAttack.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANKCLOSE</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\TANKCLOSE\TankCloseGoto.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANKCLOSE</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\TANKCLOSE\TankCloseGotoPath.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANKCLOSE</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\TANKCLOSE\TankCloseIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANKCLOSE</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\TANKCLOSE\TankCloseRunAway.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANKCLOSE</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\TANKCLOSE\TankCloseSwitchPath.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANKCLOSE</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\TANKFIXED\TankFixedGoto.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANKFIXED</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\VEHICLES\TANKFIXED\TankFixedIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANKFIXED</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\ActionTemplate.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\AnimationTemplate.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\Dummy.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\GoToTemplate.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\GruntAction.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\GruntAnimation.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\GruntGoTo.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\HeavyAction.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\HeavyAnimation.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\HeavyGoTo.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\HumanAction.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\HumanAnimation.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\HumanGoTo.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\LockhartGoTo.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\PingerAction.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\PingerAnimation.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\StalkerAction.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\StalkerAnimation.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\StalkerGoTo.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Characters\AICharacter.lua">
+      <Filter>Scripts\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Characters\DEFAULT.lua">
+      <Filter>Scripts\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Characters\Personalities\Player.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Characters\Personalities\SuperDumb.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Characters\VEHICLES\Aaa.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Characters\VEHICLES\Apc.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Characters\VEHICLES\Boat.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Characters\VEHICLES\Car.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Characters\VEHICLES\Heli.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Characters\VEHICLES\HeliAggressive.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Characters\VEHICLES\PatrolBoat.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Characters\VEHICLES\Tank.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Characters\VEHICLES\TankClose.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Characters\VEHICLES\TankFixed.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Characters\VEHICLES\Vtol.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Formations\FormationManager.lua">
+      <Filter>Scripts\AI\Formations</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\GoalPipesAlienTick.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\GoalPipesCoordination.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\GoalPipesGrunt.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\GoalPipesHeavy.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\GoalPipesHeli.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\GoalPipesHuman.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\GoalPipesLockhart.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\GoalPipesPinger.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\GoalPipesShared.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\GoalPipesStalker.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\PipeManager.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\PipeManagerGrunt.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\PipeManagerHeavy.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\PipeManagerHuman.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\PipeManagerPinger.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\PipeManagerReusable.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\PipeManagerStalker.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\PipeManagerVehicle.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Logic\AI_Utils.lua">
+      <Filter>Scripts\AI\Logic</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Logic\BlackBoard.lua">
+      <Filter>Scripts\AI\Logic</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Packs\Animation\Basic.lua">
+      <Filter>Scripts\AI\Packs\Animation</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Packs\Animation\PACKS.lua">
+      <Filter>Scripts\AI\Packs\Animation</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\TPS\AlienGruntQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\TPS\AlienTickQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\TPS\HeavyQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\TPS\HumanGruntQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\TPS\LockhartQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\TPS\PingerQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\TPS\SharedQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\TPS\StalkerQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\DataPatcher\patchablecvars.txt">
+      <Filter>Scripts\DataPatcher</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\EntityPoolDefinitions.xml">
+      <Filter>Scripts\Entities</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\actor\BasicActor.lua">
+      <Filter>Scripts\Entities\actor</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\actor\Hologram.lua">
+      <Filter>Scripts\Entities\actor</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\actor\player.lua">
+      <Filter>Scripts\Entities\actor</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\actor\spectator.lua">
+      <Filter>Scripts\Entities\actor</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\actor\Parameters\AlienGrunt_Params.xml">
+      <Filter>Scripts\Entities\actor\Parameters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\actor\Parameters\AlienHeavy_Params.xml">
+      <Filter>Scripts\Entities\actor\Parameters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\actor\Parameters\AlienStalker_Params.xml">
+      <Filter>Scripts\Entities\actor\Parameters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\actor\Parameters\Default_Params.xml">
+      <Filter>Scripts\Entities\actor\Parameters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\actor\Parameters\Hologram_Params.xml">
+      <Filter>Scripts\Entities\actor\Parameters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\actor\Parameters\HumanGrunt_Params.xml">
+      <Filter>Scripts\Entities\actor\Parameters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\actor\Parameters\Player_EntityClassParams.xml">
+      <Filter>Scripts\Entities\actor\Parameters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\actor\Parameters\Player_Params.xml">
+      <Filter>Scripts\Entities\actor\Parameters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\actor\Animation\CharacterDBAs.xml">
+      <Filter>Scripts\Entities\actor\Animation</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\AIAlertness.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\AIAnchor.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\AIReinforcementSpot.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\AISpawner.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\AITerritory.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\AIWave.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\DamageTestEnt.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\DummyPlayer.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NullAI.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NullAI_x.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\SmartObject.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\SmartObjectCondition.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\TagPoint.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewAliens\AlienBase.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewAliens\AlienGrunt.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewAliens\AlienGrunt_x.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewAliens\AlienHeavy.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewAliens\AlienHeavy_x.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewAliens\AlienPinger.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewAliens\AlienPinger_x.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewAliens\AlienStalker.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewAliens\AlienStalker_x.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewAliens\AlienTick.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewAliens\AlienTick_x.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewAliens\NullAlienTick.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewAliens\NullAlienTick_x.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewHumans\HumanBase.lua">
+      <Filter>Scripts\Entities\AI\NewHumans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewHumans\HumanDumb.lua">
+      <Filter>Scripts\Entities\AI\NewHumans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewHumans\HumanDumb_x.lua">
+      <Filter>Scripts\Entities\AI\NewHumans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewHumans\HumanGrunt.lua">
+      <Filter>Scripts\Entities\AI\NewHumans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewHumans\HumanGrunt_x.lua">
+      <Filter>Scripts\Entities\AI\NewHumans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewHumans\HumanSittingInfected.lua">
+      <Filter>Scripts\Entities\AI\NewHumans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NewHumans\HumanSittingInfected_x.lua">
+      <Filter>Scripts\Entities\AI\NewHumans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Shared\AIBase.lua">
+      <Filter>Scripts\Entities\AI\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Shared\BasicAI.lua">
+      <Filter>Scripts\Entities\AI\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Shared\BasicAIEvent.lua">
+      <Filter>Scripts\Entities\AI\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Shared\BasicAITable.lua">
+      <Filter>Scripts\Entities\AI\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AISpawners\SpawnAlien.lua">
+      <Filter>Scripts\Entities\AISpawners</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AISpawners\SpawnCivilian.lua">
+      <Filter>Scripts\Entities\AISpawners</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AISpawners\SpawnCoordinator.lua">
+      <Filter>Scripts\Entities\AISpawners</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AISpawners\SpawnGrunt.lua">
+      <Filter>Scripts\Entities\AISpawners</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AISpawners\SpawnHunter.lua">
+      <Filter>Scripts\Entities\AISpawners</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AISpawners\SpawnObserver.lua">
+      <Filter>Scripts\Entities\AISpawners</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AISpawners\SpawnScout.lua">
+      <Filter>Scripts\Entities\AISpawners</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AISpawners\SpawnTrooper.lua">
+      <Filter>Scripts\Entities\AISpawners</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Boids\Birds.lua">
+      <Filter>Scripts\Entities\Boids</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Boids\Boid.lua">
+      <Filter>Scripts\Entities\Boids</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Boids\Bugs.lua">
+      <Filter>Scripts\Entities\Boids</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Boids\Chickens.lua">
+      <Filter>Scripts\Entities\Boids</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Boids\Crabs.lua">
+      <Filter>Scripts\Entities\Boids</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Boids\Fish.lua">
+      <Filter>Scripts\Entities\Boids</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Boids\Frogs.lua">
+      <Filter>Scripts\Entities\Boids</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Boids\Plover.lua">
+      <Filter>Scripts\Entities\Boids</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Boids\Turtles.lua">
+      <Filter>Scripts\Entities\Boids</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Default\GeomEntity.lua">
+      <Filter>Scripts\Entities\Default</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Default\RopeEntity.lua">
+      <Filter>Scripts\Entities\Default</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Doors\AdvancedDoor.lua">
+      <Filter>Scripts\Entities\Doors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Doors\AnimDoor.lua">
+      <Filter>Scripts\Entities\Doors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Doors\AutomaticDoor1Piece.lua">
+      <Filter>Scripts\Entities\Doors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Doors\Door.lua">
+      <Filter>Scripts\Entities\Doors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Elevators\Elevator.lua">
+      <Filter>Scripts\Entities\Elevators</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Elevators\ElevatorSwitch.lua">
+      <Filter>Scripts\Entities\Elevators</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Environment\Rain.lua">
+      <Filter>Scripts\Entities\Environment</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Environment\Shake.lua">
+      <Filter>Scripts\Entities\Environment</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Environment\Tornado.lua">
+      <Filter>Scripts\Entities\Environment</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\HUD\HUD_Object.lua">
+      <Filter>Scripts\Entities\HUD</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\AmmoCrate.lua">
+      <Filter>Scripts\Entities\Items</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Explosive.lua">
+      <Filter>Scripts\Entities\Items</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Item.lua">
+      <Filter>Scripts\Entities\Items</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\ItemPackages.xml">
+      <Filter>Scripts\Entities\Items</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\ItemSystemMath.lua">
+      <Filter>Scripts\Entities\Items</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\AssaultScope.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\AY69Ironsight.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\Detonator.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\ExtendedClip.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\FelineIronsight.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\GaussAttachment.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\GrenadeLauncher.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\GrendelIronsight.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\KVoltIronsight.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\LaserSight.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\LightShotgun.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\MK60Ironsight.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\PistolLaserSight.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\Rapid.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\Reflex.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\ScarabIronsight.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\SDMHologram.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\Silencer.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\SilencerPistol.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\Single.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\SniperScope.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\alienassaultbullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\alienassaultbullet2.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\aliengunship_clustermissiles.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\aliengunship_pulsecannon.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\alienminigunbullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\alienmortar.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\AlienNailGrenade.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\clusterbomb.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\Grunt_Plasma.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\Gunship_Grenade.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\Gunship_missile.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\hurricanealienbullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\MP_aliengunship_pulsecannon.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\Pinger_Plasma.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\ShadowSniperBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\Stalker_ShotgunShell.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\turretbullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\50bullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\AGLGrenade.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\APCRocket.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\AttachmentGaussBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\AttachmentShotgunShell.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\Bullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\C4Explosive.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\ExplosiveGrenade.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\Flashbang.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\GaussBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\GrenadeLauncherGrenade.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\GrendelBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\HeavyBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\HMGBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\Hologram.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\HPistolBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\HurricaneBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\KvoltBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\LightningBolt.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\LTagGrenade.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\MikeBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\PerkMikeBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\PistolBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\PlasmaBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\Rocket.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\ScarBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\ShotgunShell.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\SMGBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\SmokeGrenade.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\SniperBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\SpammerRocket.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\swarmermissile.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Perks\Chaff.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Perks</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Perks\StampPerk.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Perks</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Vehicles\APCCannon_ammo.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Vehicles\Helicopter_Rocket.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Vehicles\swarmermissileHeli.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Gamemodes\Dogtag.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Gamemodes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Binoculars.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\NoWeapon.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\AlienTurret.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\attackship_clusterbomb.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Grunt_NailGrenadeLauncher.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Grunt_PlasmaGun.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Gunship_AGL.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Gunship_swarmer.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Heavy_minigun.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Heavy_mortar.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Pinger_Hurricane.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Pinger_PlasmaGun.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Stalker_SecondShotgun.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Stalker_Shotgun.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Debug\DebugGun.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Debug</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Debug\SCARAudio.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Debug</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\AGL.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\AIGrenades.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\AutoTurret.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\AY69.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\C4.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\CamoSCAR.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\CellFeline.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\CellGauss.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\CellHammer.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\CellK-Volt.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\CellMike.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\CellSCAR.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\CellSCARAB.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\DesertSCAR.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\DSG1.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\Feline.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\FlashBangGrenades.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\FragGrenades.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\Fy71.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\Gauss.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\Grendel.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\Hammer.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\HandLTag.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\HMG.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\Jackal.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\JAW.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\K-Volt.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\lightning.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\LTAG.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\Marshall.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\mike.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\Mk60.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\NanoBow.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\Nova.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\PickAndThrowWeapon.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\plasma_thrower.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\Revolver.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\SCAR.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\SCARAB.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\SmokeGrenades.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\Spammer.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\swarmer.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Vehicles\AlienGunship_ClusterRockets.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Vehicles\AlienGunship_PulseCannon.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Vehicles\APCCannon.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Vehicles\APCRocketLauncher.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Vehicles\HelicopterHMG.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Vehicles\HelicopterRockets.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Vehicles\VehicleAGL.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Vehicles\VehicleHMG.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Vehicles\VehicleSpammer.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Lights\DestroyableLight.lua">
+      <Filter>Scripts\Entities\Lights</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Lights\EnvironmentLight.lua">
+      <Filter>Scripts\Entities\Lights</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Lights\IndirectLight.lua">
+      <Filter>Scripts\Entities\Lights</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Lights\Light.lua">
+      <Filter>Scripts\Entities\Lights</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Lights\LightShape.lua">
+      <Filter>Scripts\Entities\Lights</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Lights\RigidBodyLight.lua">
+      <Filter>Scripts\Entities\Lights</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Lights\SimpleIndirectLight.lua">
+      <Filter>Scripts\Entities\Lights</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Lights\SimpleLight.lua">
+      <Filter>Scripts\Entities\Lights</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\AlienGunshipSpawnPoint.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\AlienGunshipWayPoint.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\AssaultIntel.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\BTBBomb.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\BTBBombBase.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\BTBBombSite.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\CrashSiteLocation.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\CTFBase.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\CTFFlag.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\EnvironmentWeapon_Rooted.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\ExtractionAlienTick.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\ExtractionPoint.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\ExtractionWeaponSpawn.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\ForbiddenArea.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\PowerStruggleNode.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\SpawnGroup.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\SpectatorPoint.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\SuitDisruptor.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\SuitDisruptorEffect.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\TeamRandomSoundVolume.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\TeamSoundSpot.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\VTOLSpawnPoint.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\NanoSuit\nanosuit.xml">
+      <Filter>Scripts\Entities\NanoSuit</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\AlienDropPod.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\BreakableObject.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\CameraShake.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\CameraSource.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\CameraTarget.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\CharacterAttachHelper.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\Checkpoint.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\CloneFactory.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\Comment.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\DecalPlacer.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\Fan.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\Hazard.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\InteractiveEntity.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\Mine.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\MissionObjective.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\MissionPathHelper.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\PingerPoint.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\PlayerModelChanger.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\PrecacheCamera.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\RaisingWater.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\RigidBody.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\ShootingTarget.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\SoundSupressor.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\SpawnPoint.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\SpotterScannable.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\Switch.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\TacticalEntity.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\Wind.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Particle\ParticleEffect.lua">
+      <Filter>Scripts\Entities\Particle</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\AnimObject.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\AreaBezierVolume.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\BasicEntity.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\BreakableObject.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\Breakage.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\Cloth.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\Constraint.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\DeadBody.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\DestroyableObject.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\Explosion.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\GravityBox.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\GravitySphere.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\GravityStream.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\GravityStreamCap.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\GravityValve.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\PressurizedObject.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\RigidBodyEx.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\rope.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Physics\WindArea.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\PlayerInteractive\DeployableBarrier.lua">
+      <Filter>Scripts\Entities\PlayerInteractive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\PlayerInteractive\InteractiveObjectEx.lua">
+      <Filter>Scripts\Entities\PlayerInteractive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Render\Cloud.lua">
+      <Filter>Scripts\Entities\Render</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Render\Flash.lua">
+      <Filter>Scripts\Entities\Render</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Render\Fog.lua">
+      <Filter>Scripts\Entities\Render</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Render\FogVolume.lua">
+      <Filter>Scripts\Entities\Render</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Render\Lightning.lua">
+      <Filter>Scripts\Entities\Render</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Render\PrismObject.lua">
+      <Filter>Scripts\Entities\Render</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Render\ViewDist.lua">
+      <Filter>Scripts\Entities\Render</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Render\VolumeObject.lua">
+      <Filter>Scripts\Entities\Render</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Sound\AmbientVolume.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Sound\Dialog.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Sound\MissionHint.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Sound\MusicEndTheme.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Sound\MusicLogicTrigger.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Sound\MusicMoodSelector.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Sound\MusicPlayPattern.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Sound\MusicStinger.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Sound\MusicThemeSelector.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Sound\RandomAmbientSound.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Sound\RandomAmbientSoundPreset.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Sound\RandomSoundVolume.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Sound\ReverbVolume.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Sound\SoundEventSpot.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Sound\SoundExclusive.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Sound\SoundExclusivePreset.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Sound\SoundMoodVolume.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Sound\SoundSpot.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Triggers\AICheckInBox.lua">
+      <Filter>Scripts\Entities\Triggers</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Triggers\AreaTrigger.lua">
+      <Filter>Scripts\Entities\Triggers</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Triggers\CinematicTrigger.lua">
+      <Filter>Scripts\Entities\Triggers</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Triggers\DelayTrigger.lua">
+      <Filter>Scripts\Entities\Triggers</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Triggers\MultipleTrigger.lua">
+      <Filter>Scripts\Entities\Triggers</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Triggers\ProximityTrigger.lua">
+      <Filter>Scripts\Entities\Triggers</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\def_vehicle.xml">
+      <Filter>Scripts\Entities\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\DestroyedVehicle.lua">
+      <Filter>Scripts\Entities\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\veed_defaults.xml">
+      <Filter>Scripts\Entities\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\VehicleBase.lua">
+      <Filter>Scripts\Entities\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\VehicleBaseAI.lua">
+      <Filter>Scripts\Entities\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\VehiclePartDetached.lua">
+      <Filter>Scripts\Entities\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\VehiclePool.lua">
+      <Filter>Scripts\Entities\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\VehicleSeat.lua">
+      <Filter>Scripts\Entities\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\VehicleSystem.lua">
+      <Filter>Scripts\Entities\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\DamagesTemplates\def_vehicledamages.xml">
+      <Filter>Scripts\Entities\Vehicles\DamagesTemplates</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\DamagesTemplates\DefaultVehicleDamages.xml">
+      <Filter>Scripts\Entities\Vehicles\DamagesTemplates</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\Alien_Dropship.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\Alien_Gunship.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\AssaultBuggy.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\blackopshelicoptercrysis2.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\bmf3000.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\icv.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\icv_turret.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\rhib.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\US_VTOL_GunShip.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\Xml\Alien_Dropship.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\Xml\Alien_Gunship.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\Xml\AssaultBuggy.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\Xml\blackopshelicoptercrysis2.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\Xml\Civ_Car.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\Xml\DefaultVehicle.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\Xml\icv.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\Xml\icv_turret.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\Xml\MP_PerkAlienGunship.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\Xml\rhib.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\Xml\US_VTOL_GunShip.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Lights\def_lights.xml">
+      <Filter>Scripts\Entities\Vehicles\Lights</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Lights\DefaultVehicleLights.xml">
+      <Filter>Scripts\Entities\Vehicles\Lights</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\ZeroG\GravitySphere.lua">
+      <Filter>Scripts\Entities\ZeroG</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\AICrate.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\AITrigger.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\AnimObject.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\AreaMine.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\AutomaticElevator.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\BFly.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\BoatTrampolineTrigger.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\CameraFocus.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\CameraTargetPoint.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\chain.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\cloth.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\DamageArea.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\fan.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\fan2.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\FlagEntity.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\FrogMine.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\GameEvent.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\Grasshopper.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\HeliStatic.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\ImpulseTrigger.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\ParticleSpray.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\PlaceableExplo.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\PlaceableGeneric.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\ProximityDamage.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\ProximityKeyTrigger.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\ProximityMine.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\pusher.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\ShootTarget.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\SmartProximityTrigger.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\Storm.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\SwingingObject.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\SwivilChair.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\TV.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\VisibilityTrigger.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\Watch.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\_Archive\Waypoint.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AlienTech\AlienTech.lua">
+      <Filter>Scripts\Entities\AlienTech</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Expressions\CombatRandomExpressions.lua">
+      <Filter>Scripts\Expressions</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Expressions\DeadRandomExpressions.lua">
+      <Filter>Scripts\Expressions</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Expressions\DefaultRandomExpressions.lua">
+      <Filter>Scripts\Expressions</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Expressions\NoRandomExpressions.lua">
+      <Filter>Scripts\Expressions</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Expressions\SearchRandomExpressions.lua">
+      <Filter>Scripts\Expressions</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FeatureTests\CaptureTheFlag.xml">
+      <Filter>Scripts\FeatureTests</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FeatureTests\CrashSiteTests.xml">
+      <Filter>Scripts\FeatureTests</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FeatureTests\FeatureTests.xml">
+      <Filter>Scripts\FeatureTests</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FeatureTests\FeatureTestsSP.xml">
+      <Filter>Scripts\FeatureTests</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FeatureTests\FindAndJoinGame.xml">
+      <Filter>Scripts\FeatureTests</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FeatureTests\found_checkpoints.csv">
+      <Filter>Scripts\FeatureTests</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FeatureTests\FrontEndTests.xml">
+      <Filter>Scripts\FeatureTests</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FeatureTests\HostMigration.xml">
+      <Filter>Scripts\FeatureTests</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FeatureTests\KillCamTests.xml">
+      <Filter>Scripts\FeatureTests</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FeatureTests\ShaderBuilder.xml">
+      <Filter>Scripts\FeatureTests</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FeatureTests\StressTester.xml">
+      <Filter>Scripts\FeatureTests</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FeatureTests\TwoPlayers.xml">
+      <Filter>Scripts\FeatureTests</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FeatureTests\WinLoseTests.xml">
+      <Filter>Scripts\FeatureTests</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FlowNodes\CameraShake.lua">
+      <Filter>Scripts\FlowNodes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FlowNodes\CloakMode.lua">
+      <Filter>Scripts\FlowNodes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FlowNodes\ScriptCommand.lua">
+      <Filter>Scripts\FlowNodes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FlowNodes\SpawnParticleEffect.lua">
+      <Filter>Scripts\FlowNodes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FlowNodes\TestScripted.lua">
+      <Filter>Scripts\FlowNodes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FrontEnd\CW2FrontEnd.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FrontEnd\CW2IngameFrontEnd.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FrontEnd\CW2Loading.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FrontEnd\CW2Loading_ps3.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FrontEnd\FrontEnd.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FrontEnd\IngameFrontEnd.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FrontEnd\KeyBindInfo.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FrontEnd\Loading.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FrontEnd\Loading_ps3.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FrontEnd\PadButtonsDisplay.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\AllOrNothing.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\AllOrNothing.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\Assault.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\Assault.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\BombTheBase.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\BombTheBase.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\CaptureTheFlag.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\CaptureTheFlag.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\ClientHitEffectsMP.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\CrashSite.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\CrashSite.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\EquipmentLoadoutItems.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\EquipmentLoadoutPackages.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\Extraction.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\Extraction.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\GameModes.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\GameRulesUtils.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\Gladiator.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\Gladiator.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\HitDeathReactions.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\HitDeathReactions_Defs.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\InstantAction.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\InstantAction.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\LevelNames.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\MPDamageTable.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\PowerStruggle.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\PowerStruggle.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\PrecacheLists.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\SinglePlayer.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\SinglePlayer.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\TeamInstantAction.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\TeamInstantAction.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\HUD\3DHUDObjects.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\HUD\HackingDef.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\HUD\HUDBootDef.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\HUD\HUDCvars.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\HUD\HUDObjectFileList.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\HUD\HUDObjectivesToFlashFrameList.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\HUD\HUDObjects_mp.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\HUD\HUDObjects_services.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\HUD\HUDObjects_sp.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\HUD\HUDStateDef_mp.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\HUD\HUDStateDef_sp.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\HUD\HUDStateFileList.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\HUD\SPPerksDef.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Network\CompressionPolicy.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Network\cvars.txt">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Network\DownloadMgr.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Network\EntityScheduler.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Network\OnlineAttributes.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Network\RichPresence.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Network\Scheduler.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Network\server_cvars.txt">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Network\StatsConfig.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Network\StatsConfig_BETA.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Network\wrld.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\PerkInfo\DemoScoreRewards.xml">
+      <Filter>Scripts\PerkInfo</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\PerkInfo\EPDScoreRewards.xml">
+      <Filter>Scripts\PerkInfo</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\PerkInfo\MPRevealScoreRewards.xml">
+      <Filter>Scripts\PerkInfo</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\PerkInfo\PerkInfo.xml">
+      <Filter>Scripts\PerkInfo</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\PerkInfo\ScoreRewards.xml">
+      <Filter>Scripts\PerkInfo</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\CompletionStartValues.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\CustomClass.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\DemoLevels.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\DemoLockedDogtags.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\DemoRanks.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\EPDLevels.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\EPDRanks.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\Events.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\Levels.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\MPRevealLevels.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\PerkInfo\PerkVars.xml">
+      <Filter>Scripts\PerkInfo</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\MPRevealRanks.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\PersistantStatMapParams.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\ProgressionTokens.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\Ranks.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\SkillAssessments.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\SkillAssessmentsBetaDemo.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\Presale\LimitedEdition.xml">
+      <Filter>Scripts\Progression\Presale</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\Presale\Presale1.xml">
+      <Filter>Scripts\Progression\Presale</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\Presale\Presale2.xml">
+      <Filter>Scripts\Progression\Presale</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\Presale\Presale3.xml">
+      <Filter>Scripts\Progression\Presale</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Sounds\BattlechatterData.xml">
+      <Filter>Scripts\Sounds</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Sounds\cw2_Annoucements.xml">
+      <Filter>Scripts\Sounds</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\UI\UI2.xml">
+      <Filter>Scripts\UI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\UI\UI2_cw2_loading_hints.xml">
+      <Filter>Scripts\UI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\UI\UI2_cw2_missionobjectives.xml">
+      <Filter>Scripts\UI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\UI\UI2Textures.xml">
+      <Filter>Scripts\UI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\UI\UI2Textures_cw2.xml">
+      <Filter>Scripts\UI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Utils\AIDebugUtils.lua">
+      <Filter>Scripts\Utils</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Utils\Containers.lua">
+      <Filter>Scripts\Utils</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Utils\EntityUtils.lua">
+      <Filter>Scripts\Utils</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Utils\Math.lua">
+      <Filter>Scripts\Utils</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Utils\ZeroG.lua">
+      <Filter>Scripts\Utils</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AlienTech\Xml\PowerStruggleNode.xml">
+      <Filter>Scripts\Entities\AlienTech\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AlienTech\SpearPanelConfig.lua">
+      <Filter>Scripts\Entities\AlienTech</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\DroneBehaviors.lua">
+      <Filter>Scripts\AI\Behaviors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AH_AlertedInvestigateInterested.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AH_AlertedInvestigateThreatened.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HG_CombatSniperCloseRangeInCover.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HG_CombatSniperCloseRangeRelocate.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HG_CombatUnderPressureRelocate.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\ScorcherBehaviors.lua">
+      <Filter>Scripts\AI\Behaviors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\ScorcherGoTo.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\GoalPipesDrone.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\GoalPipesScorcher.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\Drone.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\Grunt.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\GruntSniper.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\ScorcherTree.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\TPS\DroneQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Characters\Drone.lua">
+      <Filter>Scripts\Entities\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Characters\Drone_x.lua">
+      <Filter>Scripts\Entities\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Characters\Husk.lua">
+      <Filter>Scripts\Entities\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Characters\Husk_x.lua">
+      <Filter>Scripts\Entities\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Characters\Scorcher.lua">
+      <Filter>Scripts\Entities\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Characters\Scorcher_x.lua">
+      <Filter>Scripts\Entities\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\HUD\HUD_MessagePlane.lua">
+      <Filter>Scripts\Entities\HUD</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\ExplosiveArrowMode.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\StickArrowMode.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\ExplosiveArrow.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\StickyArrow.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Husk_laser.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\NanoSuit\hunter.xml">
+      <Filter>Scripts\Entities\NanoSuit</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\PingerMP.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\Xml\PingerMP.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\KillCam\KillCam.xml">
+      <Filter>Scripts\KillCam</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Mannequin\ProcDefs.xml">
+      <Filter>Scripts\Mannequin</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Matchmaking\matchmaking.lua">
+      <Filter>Scripts\Matchmaking</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Network\Protect.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Network\ProtectDedicated.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\WeaponMelee.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FrontEnd\DatabaseContent.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\HitTypes.xml">
+      <Filter>Scripts\Entities\Items</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FrontEnd\DatabaseContent.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\alienminigunpellet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\AmmoCrateMP.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AlienTech\CrashPodPanelConfig.lua">
+      <Filter>Scripts\Entities\AlienTech</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AlienTech\DeadCeph_Heavy.lua">
+      <Filter>Scripts\Entities\AlienTech</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AlienTech\DeadCeph_Scorcher.lua">
+      <Filter>Scripts\Entities\AlienTech</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AlienTech\DeadCeph_Stalker.lua">
+      <Filter>Scripts\Entities\AlienTech</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AlienTech\Xml\CrashSiteLocation.xml">
+      <Filter>Scripts\Entities\AlienTech\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AlienTech\Xml\DeadCeph_Heavy.xml">
+      <Filter>Scripts\Entities\AlienTech\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AlienTech\Xml\DeadCeph_Scorcher.xml">
+      <Filter>Scripts\Entities\AlienTech\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AlienTech\Xml\DeadCeph_Stalker.xml">
+      <Filter>Scripts\Entities\AlienTech\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Assignments.lua">
+      <Filter>Scripts\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\GruntBehaviors.lua">
+      <Filter>Scripts\AI\Behaviors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\GruntLogicControl.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\TPS\ScorcherQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\actor\playerHeavy.lua">
+      <Filter>Scripts\Entities\actor</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\NavigationSeedPoint.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\ScanSpot.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\alienrocket.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\TyphoonShell.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\PingerMP_Hurricane.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\PingerMP_PlasmaGun.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\TargetMarker.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\Typhoon.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\Xml\Car_rippable_doors.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Vehicles\Implementations\Xml\icv_turret_boss.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\StickyExplosiveArrow.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\EMPGrenade.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\EMPGrenades.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Turret\Turret.lua">
+      <Filter>Scripts\Entities\Turret</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Environment\WaterVolume.lua">
+      <Filter>Scripts\Entities\Environment</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\Challenges.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\HUD\TacticalOverrideEntity.lua">
+      <Filter>Scripts\Entities\HUD</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\HuskSlaveBehaviors.lua">
+      <Filter>Scripts\AI\Behaviors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\MastermindBehaviors.lua">
+      <Filter>Scripts\AI\Behaviors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\HeavyBehaviors.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanBehaviors.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\GoalPipesHuskSlave.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\GoalPipesMastermind.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\HuskSlaveTree.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\MastermindTree.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Characters\HuskSlave.lua">
+      <Filter>Scripts\Entities\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Characters\HuskSlave_x.lua">
+      <Filter>Scripts\Entities\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Characters\Mastermind.lua">
+      <Filter>Scripts\Entities\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Characters\Mastermind_x.lua">
+      <Filter>Scripts\Entities\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\EnvironmentalWeapons\EnvironmentalWeapon_Vent.lua">
+      <Filter>Scripts\Entities\EnvironmentalWeapons</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\Bayonet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\ForeGrip.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\MatchBarrel.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\MuzzleBreak.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\BossPlasmaBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\deflectedblast.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\AlienTurret_Gun.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Boss_minigun.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Boss_rocket.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Boss_strickymines.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Boss_thrower.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\CellUseableTurret.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\NanoBowMP.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\NanoBowMPPred.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\PREDATOR.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\SPEARS.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Sounds\BattlechatterVars.xml">
+      <Filter>Scripts\Sounds</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\DeflectorShield.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\HuskSlaveBehaviors.lua">
+      <Filter>Scripts\AI\Behaviors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\MastermindBehaviors.lua">
+      <Filter>Scripts\AI\Behaviors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\HeavyBehaviors.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewHumans\HumanBehaviors.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\GoalPipesHuskSlave.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\GoalPipes\GoalPipesMastermind.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\HuskSlaveTree.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\MastermindTree.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\DataPatcher\RunOnce.lua">
+      <Filter>Scripts\DataPatcher</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Characters\HuskSlave.lua">
+      <Filter>Scripts\Entities\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Characters\HuskSlave_x.lua">
+      <Filter>Scripts\Entities\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Characters\Mastermind.lua">
+      <Filter>Scripts\Entities\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Characters\Mastermind_x.lua">
+      <Filter>Scripts\Entities\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\EnvironmentalWeapons\EnvironmentalWeapon_Vent.lua">
+      <Filter>Scripts\Entities\EnvironmentalWeapons</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\Bayonet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\ForeGrip.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\MatchBarrel.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\MuzzleBreak.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\BossPlasmaBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\deflectedblast.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\AlienTurret_Gun.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Boss_minigun.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Boss_rocket.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Boss_strickymines.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Boss_thrower.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\CellUseableTurret.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\NanoBowMP.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\NanoBowMPPred.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\HuskReplenisher.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\PREDATOR.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\SPEARS.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Sounds\BattlechatterVars.xml">
+      <Filter>Scripts\Sounds</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Sequence.lua">
+      <Filter>Scripts\AI\Behaviors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Environment\ZipLine.lua">
+      <Filter>Scripts\Entities\Environment</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\ElectricArrow.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\ElectricArrowMode.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\AirBurstBowArrow.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\AirBurstArrowMode.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\AirBurstFragment.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\ContextualNavigation\LedgeObject.lua">
+      <Filter>Scripts\Entities\ContextualNavigation</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\ContextualNavigation\LedgeObjectStatic.lua">
+      <Filter>Scripts\Entities\ContextualNavigation</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\HumanBehaviors.lua">
+      <Filter>Scripts\AI\Behaviors</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyFireMortarLob.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\NewAliens\AlienHeavy\HeavyStandAndFight.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\PingerGoTo.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\Behaviors\Shared\ScorcherAnimation.lua">
+      <Filter>Scripts\AI\Behaviors\Shared</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\BehaviorTrees\HumanTree.xml">
+      <Filter>Scripts\AI\BehaviorTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\SelectionTrees\HumanTree.xml">
+      <Filter>Scripts\AI\SelectionTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Characters\Human.lua">
+      <Filter>Scripts\Entities\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Characters\Human_x.lua">
+      <Filter>Scripts\Entities\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\alienassaultbulletbuffed.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Aliens\HuskBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\humanturretbullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Grunt_PlasmaRifle.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\HuskPrototype_AttackOverWall.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Husk_gun.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\HumanTurret_Gun.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Vehicles\VTOLHMG.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\DangerousRigidBody.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Multiplayer\MPPath.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FrontEnd\FrontEndModelCache.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameObjectSerializationOrder.xml">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Matchmaking\matchmaking.xml">
+      <Filter>Scripts\Matchmaking</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Progression\StatsEntityIds.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Environment\SmartMine.lua">
+      <Filter>Scripts\Entities\Environment</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Special\SmartMineExplosive.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Special</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Environment\DoorPanel.lua">
+      <Filter>Scripts\Entities\Environment</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Perks\DeflectionFragment.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Perks</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\BoundingContainer.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\NYFeed\NYFeed.xml">
+      <Filter>Scripts\NYFeed</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Environment\WaterRipplesGenerator.lua">
+      <Filter>Scripts\Entities\Environment</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Environment\AlienBattery.lua">
+      <Filter>Scripts\Entities\Environment</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Special\AlienBatteryExplosive.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Special</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Levels\Cinematic_VTolMG.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AlienTech\Xml\DeadCeph_Grunt.xml">
+      <Filter>Scripts\Entities\AlienTech\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Levels\CUTBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Levels</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Levels\CUTRocket.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Levels</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Levels\RemoteDetonatorAmmo.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Levels</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Environment\LightningArc.lua">
+      <Filter>Scripts\Entities\Environment</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Vehicles\RHibMountedWeapon.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\BehaviorTrees\HelicopterTree.xml">
+      <Filter>Scripts\AI\BehaviorTrees</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\AI\TPS\HelicopterQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\PickableAmmo.lua">
+      <Filter>Scripts\Entities\Items</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Characters\AlienBoss.lua">
+      <Filter>Scripts\Entities\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AI\Characters\Xml\AlienBoss.xml">
+      <Filter>Scripts\Entities\AI\Characters\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Aliens\AlienBossDrillHead.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\FrontEnd\LoadingBar.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Environment\Msg3D.lua">
+      <Filter>Scripts\Entities\Environment</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\GameRules\SPMercyTimeFilters.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Ammo\Humans\TaggingArrow.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\TaggingArrowMode.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\AlienTech\Xml\DeadCeph_Heavy2.xml">
+      <Filter>Scripts\Entities\AlienTech\Xml</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Others\NanosuitUpgrade.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Environment\VicinityDependentObjectMover.lua">
+      <Filter>Scripts\Entities\Environment</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Weapons\Humans\HunterBow.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\HUD\MapIconEntity.lua">
+      <Filter>Scripts\Entities\HUD</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Items\Crysis2\Accessories\TechScope.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Entities\Environment\MineField.lua">
+      <Filter>Scripts\Entities\Environment</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Playlists\OptionRestrictions.xml">
+      <Filter>Scripts\Playlists</Filter>
+    </None>
+    <None Include="..\..\..\C3\Scripts\Network\TCPServices.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+  </ItemGroup>
+</Project>

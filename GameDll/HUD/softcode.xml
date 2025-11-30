@@ -1,0 +1,4 @@
+<softcode>
+	<name>HUD</name>
+  <source>$(ProjectDir)/HUD/Objects/HUDObjectLibrary.cpp</source>
+</softcode>
